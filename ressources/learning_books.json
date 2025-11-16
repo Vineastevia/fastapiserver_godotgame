@@ -1,0 +1,16 @@
+{
+  "introduction": {
+    "page_python": "def revelerRune():\n \t print(\"La Rune apparait!\n\")",
+    "page_lua": "function revelerRune()\n \t print(\"La Rune apparait!\n\")\n end",
+    "page_c": "void revelerRune(){\n\t printf(\"La Rune apparait!\")\n }"
+  },
+  "boards":{
+    "jump_bool": "informations sur le booléen",
+    "jump_float": "informations sur le float"
+  },
+  "loops": {
+    "for": "leçon sur la boucle for",
+    "for_advanced": "leçon sur des boucles imbriquees, le pas, etc",
+    "while": "leçon sur la boucle while"
+  }
+}
